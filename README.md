@@ -8,7 +8,7 @@ Der Quellcode liegt nicht hier.
 ## ⚠️ Haftungsausschluss
 
 NEO ist ein **experimentelles Produkt**. Download, Installation und Nutzung erfolgen **ausschliesslich auf eigene Gefahr**.
-Jede Haftung für Schäden an Hard- und Software, Datenverlust oder Folgeschäden wird – soweit gesetzlich zulässig – abgelehnt.
+Jede Haftung für Schäden an Hard- und Software, Datenverlust oder Folgeschäden wird abgelehnt.
 
 ## Datenfluss
 
