@@ -10,7 +10,7 @@ Der Quellcode liegt nicht hier.
 NEO ist ein **experimentelles Produkt**. Download, Installation und Nutzung erfolgen **ausschliesslich auf eigene Gefahr**.
 Jede Haftung für Schäden an Hard- und Software, Datenverlust oder Folgeschäden wird abgelehnt.
 
-Lizenz: [MIT](LICENSE). Die Software wird «AS IS» bereitgestellt, WITHOUT WARRANTY OF ANY KIND.
+Lizenz: [Freeware-Lizenz](LICENSE): kostenlos für private und interne Nutzung, keine Weitergabe und kein Verkauf, «AS IS», ohne Gewährleistung und Haftung.
 Für NEO gibt es **keine** Zusage, dass er sicher, fehlerfrei oder getestet ist. Es ist eine Beta und Work in Progress.
 
 ## Datenfluss
