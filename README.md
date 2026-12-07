@@ -25,5 +25,5 @@ Die Exe ist derzeit **nicht code-signiert**; Windows SmartScreen kann deshalb wa
 Prüfe vor dem Start den SHA-256-Hash (steht in den Release Notes):
 
 ```powershell
-Get-FileHash .\Neo-Setup-1.3.0.exe -Algorithm SHA256
+Get-FileHash .\Neo-Setup-<version>.exe -Algorithm SHA256
 ```
