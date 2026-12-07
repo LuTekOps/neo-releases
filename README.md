@@ -5,15 +5,18 @@ Der Quellcode liegt nicht hier.
 
 **Download:** [Neueste Version](https://github.com/LuTekOps/neo-releases/releases/latest)
 
-## ⚠️ Haftungsausschluss
+## ⚠️ Haftungsausschluss (Beta)
 
 NEO ist ein **experimentelles Produkt**. Download, Installation und Nutzung erfolgen **ausschliesslich auf eigene Gefahr**.
 Jede Haftung für Schäden an Hard- und Software, Datenverlust oder Folgeschäden wird abgelehnt.
 
+Lizenz: [MIT](LICENSE). Die Software wird «AS IS» bereitgestellt, WITHOUT WARRANTY OF ANY KIND.
+Für NEO gibt es **keine** Zusage, dass er sicher, fehlerfrei oder getestet ist. Es ist eine Beta und Work in Progress.
+
 ## Datenfluss
 
-NEO arbeitet mit **deinem eigenen** Google-Gemini-API-Key oder über Google Antigravity.
-Deine Eingaben werden direkt an Google übermittelt und dort nach den Bedingungen von Google verarbeitet.
+NEO nutzt Google Gemini (eigener API-Key oder Google Antigravity), optional Edge-Stimmen (Microsoft), Telegram sowie deine Mail- und Kalenderdienste.
+Daten gehen direkt an die Dienste, die du verbindest. Gedächtnis (RAG), Audit-Log und Einstellungen bleiben lokal.
 LuTekOps erhält keine dieser Daten.
 
 ## Integrität prüfen
